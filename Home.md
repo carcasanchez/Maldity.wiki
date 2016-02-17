@@ -17,6 +17,7 @@ Jasna will interact with them to reveal the mistery of the curse, even with her 
 haunted by ancient horrors and unmerciful spirits.
 
 ##Game Map
+![](http://citm.fundacioupc.com/files/espai/14761.jpg)
 
 ##Items and NPC's
   Jasna will have few weapons, and only melee combat ones.
