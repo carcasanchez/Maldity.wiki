@@ -9,7 +9,7 @@ Year 20X0
 investigate the phantom coastal village of Baiona, under the suspicious of being the hostage of
 military enemy operations.
 
-  The high-tech equiped group approaches to the village, and then they fall into an ambush,
+  The high-tech equipped group approaches to the village, and then they fall into an ambush,
 perpetrated by a misterious knight with skeleton face. Jasna's companions are killed, and she finds
 herself abandoned in a probably-not-enough-dead town, searching for answers.
 
