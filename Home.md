@@ -4,6 +4,7 @@
 
 ##Story and world
 Year 20X0
+
   You are Jasna, a young woman that follows the Technological Army to a secret mission:
 investigate the phantom coastal village of Baiona, under the suspicious of being the hostage of
 military enemy operations.
