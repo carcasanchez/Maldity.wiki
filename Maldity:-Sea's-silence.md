@@ -1,5 +1,5 @@
-#Welcome to Maldity: Sea's Silence
-##Text adventure with horror elements
+
+##Text-based adventure with horror elements
 ###Carlos Cabreira Sánchez
 
 ##Story and world
